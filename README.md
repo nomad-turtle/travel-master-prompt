@@ -1,36 +1,165 @@
-# Travel Master Prompt (v3)
+# 🧳 Travel Master Prompt
 
-A **100% universal, portable, provider-agnostic AI Travel Master Prompt** that works with any AI assistant from any provider — zero personal data, zero platform lock-in.
+**Tell your AI where and when you want to go, and get a complete travel plan without filling in a long questionnaire.** This page gives you a ready-made set of instructions (a "prompt") that turns ChatGPT, Claude, Gemini, Grok, or another AI assistant into your personal travel planner, with a handy guide for your phone that works even without internet.
 
-Hand `travel-master-prompt.md` to any AI and plan any trip from scratch: backpacking, business, family cruises, road trips, complex visas, multi-month routes, or mid-trip replanning.
+### ⬇️ [Download the Master Prompt](https://raw.githubusercontent.com/nomad-turtle/travel-master-prompt/main/travel-master-prompt.md) &nbsp;&nbsp;·&nbsp;&nbsp; 📱 [Try the Live Mobile Demo](https://nomad-turtle.github.io/travel-master-prompt/examples/tokyo-sample-itinerary.html)
 
----
-
-## Quick Start (30 seconds)
-
-1. Download [`travel-master-prompt.md`](./travel-master-prompt.md) (or copy its raw text).
-2. Paste or attach it to your AI assistant of choice.
-3. Tell your AI where and when you want to go — it infers non-safety defaults, delivers a concrete plan immediately, and learns your preferences progressively over time.
+Prefer to read the instructions first? **[View travel-master-prompt.md here](./travel-master-prompt.md)** &nbsp;·&nbsp; [🇪🇸 Guía rápida en español](#guia-espanol)
 
 ---
 
-## What's Inside
+## 🚀 How to use it in 3 simple steps
 
-- **[`travel-master-prompt.md`](./travel-master-prompt.md)** — Complete Version 3 · Schema 3 Master Prompt covering:
-  - **Minimal-friction planning:** concrete answers first, progressive silent preference learning, per-trip overrides.
-  - **Real-world safety & entry checks:** passport/visa/transit validity margins, home-government travel advisories + insurance-void warnings, disciplined recent traveller scam/safety reports, and pre-impact extreme-weather survival checklists.
-  - **Proactive travel alerts:** automatic 2 h pre-taxi live flight-status checks, 3–5 day severe-weather watch with active-impact 30–60 min escalation, and sell-out / ticket-release calendar reminders.
-  - **Money, cash, ATMs, cards & eSIM playbook:** pre-departure bill breakdown, DCC avoidance, mental-math currency shortcuts, 8-step real-bill conversion tables, and offline currency conversion.
-  - **Mobile-first offline HTML itinerary (`<150 KB`):** zero external assets, 2-tab layout (`My Trip` + `Itinerary`), colorblind-safe 3-level visual hierarchy, exclusive accordions, static Google Maps pins, anti-wrong-direction Metro first/last stops, and 2-PDF pre-departure print kit (Emergency Sheet + Packing List).
-  - **Optional encrypted Vault & strict privacy rules.**
-- **[`examples/tokyo-sample-itinerary.html`](./examples/tokyo-sample-itinerary.html)** — 100% fictional 4-day Tokyo mobile-first offline HTML itinerary showcase (in Spanish) demonstrating the 2-tab layout, colorblind-safe palette, offline JPY↔EUR converter, Metro first/last stops, zero-JS info tooltips, and dark mode.
+### Step 1 — Download or copy the Master Prompt
+- **To attach it as a file:** open [travel-master-prompt.md](./travel-master-prompt.md) and tap the **download arrow** near the top-right of the file. Save it to your phone or computer.
+- **To copy it:** open the [full text of the Master Prompt](https://raw.githubusercontent.com/nomad-turtle/travel-master-prompt/main/travel-master-prompt.md), select all the text, and copy it. On a computer, press **Ctrl + A** then **Ctrl + C** (on a Mac, **Cmd + A** then **Cmd + C**). Attaching the file is usually easiest on a phone.
+
+### Step 2 — Paste or attach it in your favourite AI chat
+Open a new conversation in **ChatGPT, Claude, Gemini, Grok**, or any other AI assistant. Paste the whole text into the message box (**Ctrl + V**, or **Cmd + V** on a Mac), or use the **+ / paperclip** button to attach the downloaded file.
+
+### Step 3 — Say where and when you want to go, then hit Send
+In that same conversation, write something like:
+
+> Please follow these instructions. Plan a relaxed 4-day trip to Tokyo from 10 to 13 November 2027. I have no food allergies.
+
+Mention any allergies or dietary needs, or say you have none, so the AI can suggest food safely. You can also write in your own language: the AI will answer and build your guide in that language.
+
+**No coding, no setup, and no extra accounts are needed for this prompt.** You only use the AI assistant you already have.
+
+> 💡 **If something doesn't work:** attach the downloaded file instead of pasting its text, or ask the AI to read the attached file and follow every instruction. Some AI services limit how much text you can send at once.
 
 ---
 
-## Español (Resumen rápido)
+## 📱 See what it builds for your phone
 
-1. Descarga [`travel-master-prompt.md`](./travel-master-prompt.md).
-2. Pásalo a cualquier inteligencia artificial de cualquier proveedor.
-3. Dile a dónde y cuándo quieres viajar: el prompt se encarga del itinerario móvil sin internet, alertas de vuelos y clima extremo, entradas que se agotan, consejos de efectivo/cajeros/eSIM y la hoja de emergencia imprimible.
+Your guide has just **two tabs**: **My Trip** for the big picture, and **Itinerary** for each day. The demo is a made-up trip to Tokyo written in Spanish, so those tabs are called **Mi viaje** and **Itinerario**.
 
-> **Nota:** Todo el contenido de `examples/tokyo-sample-itinerary.html` es 100% ficticio, creado solo como demostración visual.
+| 🧳 Overview and practical tips | 🗓️ Your day-by-day plans |
+|:---:|:---:|
+| <a href="docs/screenshots/01-my-trip.png"><img src="docs/screenshots/01-my-trip.png" width="220" alt="My Trip tab showing the Tokyo overview, trip mode, budget and guides"></a> | <a href="docs/screenshots/02-itinerary-today.png"><img src="docs/screenshots/02-itinerary-today.png" width="220" alt="Itinerary tab showing today's plan with Metro stops and Google Maps links"></a> |
+| **🧳 1. Your whole trip at a glance**<br>The page opens on an overview of your destination, dates, travel style and remaining budget. Tap any guide below it to learn about local scams, cash and keeping your phone connected. | **🗓️ 2. Today's plans, one tap away**<br>Today opens automatically. You can see what you've done, what's next and which Metro stops to watch for. Tap a blue pin to open that place in Google Maps. |
+| <a href="docs/screenshots/03-currency-guides.png"><img src="docs/screenshots/03-currency-guides.png" width="220" alt="Expanded currency guide with a mental-math shortcut and offline conversion of 3500 yen"></a> | <a href="docs/screenshots/04-dark-mode.png"><img src="docs/screenshots/04-dark-mode.png" width="220" alt="Itinerary screen in dark mode"></a> |
+| **💱 3. Understand local prices instantly**<br>Use a quick mental calculation, look up common coins and bills, or type any amount. Here, ¥3,500 is about €21.88, calculated without internet. Exchange rates in this demo are examples. | **🌙 4. Easy reading after dark**<br>Tap the moon at the bottom right to switch to dark mode, and the sun to switch back. The bottom buttons also take you straight to your hotel or your next stop. |
+
+- **Airplane mode? No problem.** Once saved on your phone, your own guide is **100% available offline**. It contains all your plans, addresses and currency information. Opening Google Maps or checking live flights still needs internet, unless you've downloaded offline maps beforehand.
+- **Right on your Home Screen.** If your AI gives you a link to your guide, open it in your phone's browser. On **iPhone**, use Safari's **Share** button, then **Add to Home Screen**. On **Android**, use Chrome's **⋮** menu, then **Add to Home screen**. If the AI gives you a file instead, save that file and ask it to help you open it on your phone. Open your guide while you still have internet to check that it is available offline.
+- **Easy to read for everyone.** Strong contrast, clear labels and different icons show what's important without relying on colours alone, which helps people who are colorblind.
+
+---
+
+## 🌍 Real situations you can try right now
+
+First give the AI the Master Prompt, then copy one of these messages. Change the places and dates to suit you, and add any allergies before getting food suggestions.
+
+**1. 🌆 A weekend getaway**
+> Plan a fun, affordable weekend in Lisbon for me and a friend next month. We love street food, music and walking around.
+
+**2. 🎒 Backpacking across Southeast Asia**
+> Plan 5 weeks of backpacking through Thailand, Vietnam and Cambodia starting in February. I'd like friendly hostels, local food and a reasonable daily budget.
+
+**3. 🛳️ A family cruise**
+> Plan a 7-day Mediterranean cruise for two adults and two kids aged 12 and 15 this July. Help me plan easy days at each port and make sure we're always back on the ship on time.
+
+**4. 🚗 A road trip**
+> Plan a 10-day road trip through northern Spain in September for my partner and me. Keep driving to a few hours a day and include scenic stops and great local restaurants.
+
+**5. 🛂 A trip with visas and border crossings**
+> I'm travelling from London through France, Switzerland, Italy and Morocco next spring for three weeks. I travel on a British passport. Help me check every visa, passport and transit requirement and choose a safe route.
+
+**6. 🔄 Changing plans during a trip**
+> I'm in Bangkok now. I have only booked the next two nights and my flight home from Tokyo in three weeks. Keep those bookings and plan the rest of my trip through Vietnam and Japan.
+
+**7. ☀️ Choosing the best time to go**
+> When is the best month to visit Iceland? Compare weather, crowds, prices and what I can do in each season. *(Replace Iceland with anywhere you like!)*
+
+---
+
+## ✨ Everything it does for you automatically
+
+### 🧭 Plans without interrogating you
+- Starts with a concrete plan instead of asking you dozens of questions. It only asks when safety, an essential detail or an important decision requires it.
+- Quietly learns your style from casual comments like "that was too crowded" or "I loved that café", and uses what it learns on future trips.
+- Plans meals, what to wear, how to get around and a backup plan for rain or closed places.
+
+### 📲 A mobile guide that works without signal
+- Creates **one small file (under 150 KB)** with **two tabs**, **My Trip** and **Itinerary**, that you can put on your Home Screen and read without signal.
+- Uses clear icons, labels and contrast that work well for colorblind travellers.
+- Adds **Google Maps pins** for your hotels, meals, activities and stations.
+- Lists the **first and last Metro stops** of each ride so you can check you're going the right way and know when to get off.
+- Provides full-screen **"Show driver" cards** with the address in the local language, plus allergy cards and useful local phrases.
+
+### 🛡️ Checks safety and entry requirements
+- Checks passport validity, visas and transit requirements with extra time to spare, including when you're only changing planes in a country.
+- Looks at travel advice from **your own government** and warns you if visiting a restricted area could invalidate your travel insurance.
+- Gathers recent scam reports from travellers and tells you exactly how to avoid each trick.
+- If extreme weather is coming, prepares a basic survival checklist **24–48 hours ahead**: water, food, charging your phone, shelter and emergency numbers.
+
+### 🔔 Reminds you before it matters
+- Checks your **live flight status 2 hours before you leave your hotel** for the airport and alerts you to delays, cancellations or gate changes.
+- Watches for severe weather over the next **3–5 days**, and updates every **30–60 minutes** during an active hurricane or other emergency.
+- Adds calendar reminders for tickets that sell out quickly, such as the **Ghibli Museum** or the **Alhambra**, as well as flights, trains and visa deadlines.
+
+> ℹ️ Live checks and automatic alerts depend on your AI assistant. It needs internet access to check current information and the ability to schedule tasks or use your calendar to send alerts by itself. If it can't do something, it is instructed to tell you and offer another way, such as a calendar file you can save. Always double-check important entry and safety information.
+
+### 💵 Helps with money, cash, ATMs, cards and mobile internet
+- Tells you how much cash to carry and which smaller bills or coins will be useful.
+- Explains which ATMs to use and how to avoid extra fees. Always choose to pay or withdraw in the **local currency**, rather than accepting the machine's own currency conversion.
+- Suggests which cards to bring, what to do if one gets lost, and whether a downloadable travel SIM (**eSIM**) or a local SIM is better for your trip.
+- Gives you a **mental-math trick**, **8 everyday examples based on local coins and bills**, and a currency converter that works offline.
+
+### 🖨️ Prepares a printable kit before you leave
+- **Emergency Sheet (PDF):** one sheet printed on both sides, with emergency contacts, embassy details, flights, accommodation and important health information. Print two copies: one for your luggage and one to carry with you.
+- **Packing List (PDF):** a checklist tailored to your destination, weather, activities and airline limits.
+
+### 🔒 Puts your privacy first
+- This prompt works for **anyone, anywhere**, and this public page contains **zero personal data**.
+- It instructs the AI to keep sensitive details, such as passport and bank card numbers, out of your everyday trip files.
+- An optional **encrypted Vault** lets you save private details in a password-protected file, if your AI supports it. It is **off unless you turn it on**, and you choose what goes into it.
+- Nothing should be booked, paid for, changed, cancelled or sent without your clear **yes**. Keep your own trip files private, and check the privacy settings of the AI service you use.
+
+---
+
+## ❓ Common questions
+
+<details>
+<summary><b>Do I need to download a new app?</b></summary>
+
+No. Use any AI chat you like. Your finished guide opens in your phone's web browser.
+</details>
+
+<details>
+<summary><b>Can I change my trip after it's planned?</b></summary>
+
+Yes. In the same conversation, just say what changed: "It's raining today", "Make tomorrow more relaxed" or "I missed my train." The AI will adjust the remaining plans and keep your existing bookings.
+</details>
+
+<details>
+<summary><b>Can I plan more than one trip?</b></summary>
+
+Yes. Give the AI the same Master Prompt and describe your next trip. If you start a new conversation, attach the Master Prompt again, along with any previous trip files you want it to remember.
+</details>
+
+<details>
+<summary><b>What files are on this page?</b></summary>
+
+- [travel-master-prompt.md](./travel-master-prompt.md): the instructions to give your AI.
+- [examples/tokyo-sample-itinerary.html](./examples/tokyo-sample-itinerary.html): the fictional Tokyo guide shown in the pictures.
+</details>
+
+---
+
+<a name="guia-espanol"></a>
+
+## 🇪🇸 Guía rápida en español
+
+**Travel Master Prompt** convierte cualquier inteligencia artificial en tu planificador de viajes personal.
+
+**[📥 Abrir las instrucciones para copiarlas](https://raw.githubusercontent.com/nomad-turtle/travel-master-prompt/main/travel-master-prompt.md)** &nbsp;·&nbsp; **[📱 Probar la demo de Tokio](https://nomad-turtle.github.io/travel-master-prompt/examples/tokyo-sample-itinerary.html)**
+
+1. **Descarga o copia las instrucciones.** Abre [travel-master-prompt.md](./travel-master-prompt.md) y pulsa la flecha de descarga, o copia todo el [texto completo](https://raw.githubusercontent.com/nomad-turtle/travel-master-prompt/main/travel-master-prompt.md).
+2. **Pégalas o adjunta el archivo** en una conversación nueva de ChatGPT, Claude, Gemini, Grok u otra inteligencia artificial.
+3. **Escribe a dónde y cuándo quieres viajar y pulsa Enviar.** Por ejemplo:
+
+> Sigue estas instrucciones. Planifica un viaje de 4 días a Kioto en abril de 2027. No tengo alergias alimentarias.
+
+No necesitas programar ni instalar nada nuevo. Recibirás una guía para tu móvil, disponible sin conexión una vez guardada, con tu itinerario, consejos de dinero y seguridad, y documentos para imprimir antes de salir. ¡Buen viaje! ✈️
