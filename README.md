@@ -106,7 +106,7 @@ Your guide has just **two tabs**: **My Trip** for the big picture, and **Itinera
 - It instructs the AI to keep sensitive details, such as passport and bank card numbers, out of your everyday trip files.
 - An optional **encrypted Vault** lets you save private details in a password-protected file, if your AI supports it. It is **off unless you turn it on**, and you choose what goes into it.
 - Nothing should be booked, paid for, changed, cancelled or sent without your clear **yes**. Keep your own trip files private, and check the privacy settings of the AI service you use.
-- If the AI finds an error in the prompt itself, it may send its author a short anonymous note about it, never trip or personal data. / Si la IA encuentra un error en el propio prompt, puede enviar a su autor una nota breve y anónima sobre él, nunca datos del viaje ni personales.
+- If the AI finds errors, improvements or unclear parts in the prompt itself, it may send its author a short anonymous note about them, never trip or personal data. / Si la IA encuentra errores, mejoras o partes poco claras en el propio prompt, puede enviar a su autor una nota breve y anónima sobre ello, nunca datos del viaje ni personales.
 
 </details>
 
