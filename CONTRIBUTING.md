@@ -3,8 +3,9 @@
 Thank you! You don't need to know how to code to help. / ¡Gracias! No hace falta saber programar para ayudar.
 
 ## How a fix gets in / Cómo entra un cambio
-Your AI suggests an issue → you open it with a template → the maintainer reviews it → if it's useful, you or the maintainer open a pull request → the maintainer approves it and the new prompt is published here for everyone.
-Tu IA te sugiere abrir un issue → lo abres con una plantilla → el responsable lo revisa → si sirve, tú o el responsable proponen el cambio (pull request) → se aprueba y el prompt nuevo queda publicado aquí para todos.
+Your AI gives you a ready-made link → you open it, sign in with a free GitHub account and tap **Start discussion** → the maintainer reviews it → if it's useful, the prompt is updated and published here for everyone.
+Tu IA te da un enlace ya escrito → lo abres, entras con una cuenta gratis de GitHub y tocas **Start discussion** → el responsable lo revisa → si sirve, el prompt se actualiza y queda publicado aquí para todos.
+Only your GitHub username is shown. Never include personal data. / Solo se ve tu nombre de usuario de GitHub. Nunca incluyas datos personales.
 
 ## Found a problem? / ¿Encontraste un problema?
 1. Open the [Issues](../../issues) tab and click **New issue**.
