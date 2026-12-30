@@ -2,6 +2,10 @@
 
 Thank you! You don't need to know how to code to help. / ¡Gracias! No hace falta saber programar para ayudar.
 
+## How a fix gets in / Cómo entra un cambio
+Your AI suggests an issue → you open it with a template → the maintainer reviews it → if it's useful, you or the maintainer open a pull request → the maintainer approves it and the new prompt is published here for everyone.
+Tu IA te sugiere abrir un issue → lo abres con una plantilla → el responsable lo revisa → si sirve, tú o el responsable proponen el cambio (pull request) → se aprueba y el prompt nuevo queda publicado aquí para todos.
+
 ## Found a problem? / ¿Encontraste un problema?
 1. Open the [Issues](../../issues) tab and click **New issue**.
 2. Pick **Report a problem**, say what you asked the AI, what it did, and what you expected.
