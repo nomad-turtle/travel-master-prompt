@@ -17,11 +17,11 @@ Only your GitHub username is shown. Never include personal data. / Solo se ve tu
 
 ## Want to change the prompt yourself? / ¿Quieres cambiar el prompt tú mismo?
 
-- Las correcciones se hacen en la rama `develop`, con Conventional Commits como `fix(7.3): ...` y `Closes #N`. / Fixes happen on `develop`, using Conventional Commits like `fix(7.3): ...` and `Closes #N`.
+- Las correcciones se hacen en la rama `develop`, con Conventional Commits como `fix(7.3): ...` y `Closes #N`. / Fixes land on `develop`, using Conventional Commits such as `fix(7.3): ...` and `Closes #N`.
 - `main` contiene solo las versiones estables publicadas. / `main` contains only published stable versions.
-- Cuando una versión está lista, `develop` se fusiona en `main` mediante un pull request aprobado por el propietario. / When a version is ready, merge `develop` into `main` through a pull request approved by the owner.
-- Al fusionar, el issue #N se cierra automáticamente, porque las palabras de cierre actúan sobre la rama predeterminada (`main`). / On merge, issue #N closes automatically, because closing keywords act on the default branch (`main`).
-- El enlace público del archivo siempre apunta a `main`. / The public raw link always points to `main`.
+- Cada lunes, la revisión semanal publica automáticamente esas correcciones en `main` con un pequeño cambio de versión (por ejemplo, 3.5 → 3.5.1), solo si supera todas las comprobaciones de [GUARDRAILS.md](./GUARDRAILS.md); deshace la publicación si falla la verificación posterior. / Every Monday, the weekly check automatically publishes these fixes to `main` as a new patch version (for example, 3.5 → 3.5.1), only if all checks in GUARDRAILS.md pass; it reverts the publication if later verification fails.
+- Las personas externas siguen enviando un pull request que el propietario debe aprobar. / Outside contributors still go through a pull request approved by the owner.
+- Al publicar en `main`, el issue #N se cierra automáticamente, porque las palabras de cierre actúan sobre la rama predeterminada. El enlace público del archivo siempre apunta a `main`. / Publishing to `main` automatically closes issue #N, because closing keywords act on the default branch. The public raw link always points to `main`.
 
 Las correcciones automáticas deben respetar las [reglas fijas](./GUARDRAILS.md). / Automatic fixes must follow the [fixed rules](./GUARDRAILS.md).
 
