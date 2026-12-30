@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas / Preguntas e ideas
+    url: https://github.com/nomad-turtle/travel-master-prompt/discussions
+    about: Chat with the community / Conversa con la comunidad
