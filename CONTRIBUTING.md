@@ -25,6 +25,8 @@ Only your GitHub username is shown. Never include personal data. / Solo se ve tu
 
 Las correcciones automáticas deben respetar las [reglas fijas](./GUARDRAILS.md). / Automatic fixes must follow the [fixed rules](./GUARDRAILS.md).
 
+El seguimiento de la fiabilidad del proceso automático está en [MATURITY.md](./MATURITY.md). / The reliability of the automated process is tracked in [MATURITY.md](./MATURITY.md).
+
 1. Click the pencil icon on `travel-master-prompt.md` (GitHub makes a copy for you).
 2. Make a small, focused change and explain why in one or two sentences.
 3. Click **Propose changes**, then **Create pull request** targeting `develop`. The owner reviews every change before it goes live.

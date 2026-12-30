@@ -1,0 +1,55 @@
+# Maturity of the automatic maintenance process
+
+**Resumen en español:** Este archivo mide qué tan fiable es el mantenimiento automático del prompt.
+Pasa a estado maduro solo cuando se cumplen todos los umbrales, y vuelve al estado inicial si alguno deja de cumplirse.
+
+## Metrics
+
+Automated checks update only the block below. Dates use ISO 8601 (YYYY-MM-DD).
+
+<!-- metrics:start -->
+```yaml
+reports_received: 0
+auto_fixes_applied: 0
+fixes_reverted: 0
+reports_rejected: 0
+reports_on_hold: 0
+clean_health_days_streak: 0
+last_health_check_date: null
+scenarios_tested: []
+maturity_status: developing
+mature_since: null
+```
+<!-- metrics:end -->
+
+## Test scenarios
+
+Only a scenario that ran successfully is added to scenarios_tested. Count each ID once.
+
+| ID | Scenario |
+|---|---|
+| S1 | Long Backpacking in Southeast Asia |
+| S2 | Express Business Trip to Europe |
+| S3 | Family Cruise with Kids |
+| S4 | Flight-Free Road Trip |
+| S5 | Complex Visa (Schengen or US) |
+| S6 | Mid-Trip Replanning |
+| S7 | 6–8 Month South Asia Trip |
+| S8 | Best Time of Year Query |
+
+## Fixed thresholds
+
+The system becomes mature when **all** of these hold:
+
+- **Processed reports ≥ 30.** Processed reports = auto_fixes_applied + reports_rejected + reports_on_hold.
+- **Rejected + on hold < 10% of processed reports.**
+- **No reverted fixes in the last 14 days.** fixes_reverted counts all reverted fixes; use the commit history to check whether any reversion happened in the last 14 days.
+- **clean_health_days_streak ≥ 7.**
+- **scenarios_tested contains at least 5 of the 8 scenarios.**
+
+## Rules
+
+- Automated checks may edit only the YAML metrics block between the metrics markers. They must never edit the thresholds, scenarios or rules sections.
+- When the status changes to mature, the hourly check behaves like the daily check (it acts only once a day), without waiting for January 13. Record the date in mature_since.
+- If any threshold breaks later, for example because a fix is reverted or a health check fails, set maturity_status back to developing, set mature_since to null, and resume hourly checks. A failed health check also resets clean_health_days_streak to 0.
+- Maturity never relaxes [GUARDRAILS.md](./GUARDRAILS.md). Only the owner may change the fixed thresholds or these rules.
