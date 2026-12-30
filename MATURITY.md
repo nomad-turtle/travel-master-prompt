@@ -9,13 +9,13 @@ Automated checks update only the block below. Dates use ISO 8601 (YYYY-MM-DD).
 
 <!-- metrics:start -->
 ```yaml
-# Source: simulaciones (Manila-Palawan 13, Vietnam 8, Asia 8m 12); rejected+on_hold: 9/33 (27.3%)
+# Source: simulaciones (Manila-Palawan 13, Vietnam 8, Asia 8m 12 = 33 findings; 24 auto-applied, 1 owner-ordered [A9], 8 on hold, 0 rejected; rejected+on_hold: 8/32 = 25.0%)
 # New scenarios S9–S11 also run on 2026-12-30 alongside original S1–S8
 reports_received: 33
 auto_fixes_applied: 24
 fixes_reverted: 0
 reports_rejected: 0
-reports_on_hold: 9
+reports_on_hold: 8
 clean_health_days_streak: 1
 last_health_check_date: 2026-12-30
 scenarios_tested: [S1, S2, S3, S4, S5, S6, S7, S8]
