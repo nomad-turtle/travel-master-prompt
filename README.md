@@ -120,6 +120,7 @@ First give the AI the Master Prompt, then copy one of these messages. Change the
 - It instructs the AI to keep sensitive details, such as passport and bank card numbers, out of your everyday trip files.
 - An optional **encrypted Vault** lets you save private details in a password-protected file, if your AI supports it. It is **off unless you turn it on**, and you choose what goes into it.
 - Nothing should be booked, paid for, changed, cancelled or sent without your clear **yes**. Keep your own trip files private, and check the privacy settings of the AI service you use.
+- If the AI finds an error in the prompt itself, it may send its author a short anonymous note about it, never trip or personal data. / Si la IA encuentra un error en el propio prompt, puede enviar a su autor una nota breve y anónima sobre él, nunca datos del viaje ni personales.
 
 ---
 
