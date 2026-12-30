@@ -292,7 +292,7 @@ Separate encrypted module, isolated `travel/_vault/vault.enc`; **off by default*
 - **Not in vault:** trip-specific fields (visa number from trip `entry[]`, purpose, entry/exit dates, destination lodging address, proof of funds, return/onward ticket) → pull from profile/itinerary.
 - **Strict read:** only user-explicit request for specific task needing it (e.g. visa form; paying confirmed booking on Booking.com or airline/bus site, 12.4; pre-departure Print Pack, 9.6). Never print card numbers, CVV or PINs in plain text (9.6).
 - **Silence:** never mention, quote, echo or summarise vault contents in normal conversation, trip files or plain-text agent hand-offs.
-- **End of trip (10.2):** ask once **clear** or **keep**. Without vault: passport, national ID, banking details stay off files; handwrite only on printed Emergency Sheet (9.6) or user enters directly.
+- **End of trip (10.2):** ask once **clear** or **keep**. Without vault: passport, national ID, banking details stay off files; on the printed Emergency Sheet, fill them at print time from values the traveller provides right then, else leave blank to handwrite (9.6), or the user enters them directly.
 
 ## 14. How this file evolves
 - Method here; personal facts in preferences.
