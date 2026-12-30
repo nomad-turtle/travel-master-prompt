@@ -183,6 +183,8 @@ Si encuentras un problema o quieres proponer una mejora, lee [cómo colaborar o 
 - Al fusionar, el issue #N se cierra automáticamente, porque las palabras de cierre actúan sobre la rama predeterminada (`main`). / On merge, issue #N closes automatically, because closing keywords act on the default branch (`main`).
 - El enlace público del archivo siempre apunta a `main`. / The public raw link always points to `main`.
 
+Las correcciones automáticas deben respetar las [reglas fijas](./GUARDRAILS.md). / Automatic fixes must follow the [fixed rules](./GUARDRAILS.md).
+
 </details>
 
 <details>
