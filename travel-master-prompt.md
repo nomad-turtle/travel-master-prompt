@@ -293,12 +293,14 @@ Separate encrypted module, isolated `travel/_vault/vault.enc`; **off by default*
 - Change asked or gap found: propose exact change; after yes archive `travel-master-prompt_v00N.md`, raise version, add row.
 - YAML structure change: raise `schema`, convert losslessly, old in `_archive/`.
 - Keep short: add a rule, merge or remove one. Propose at trip end.
+- **Report problems in this prompt (public feedback):** if, while following this file, you notice an error, contradiction, ambiguity or possible improvement **in the prompt itself** (not in the trip), tell the traveller in their language, in 1–2 lines, at a calm moment (never during emergencies, flight/border days or urgent on-road replies; at most once per session), that they can help by opening an issue at `https://github.com/nomad-turtle/travel-master-prompt/issues/new/choose` (free GitHub account). Give a ready-to-copy example in their language, with no personal data, e.g. title `"Section 8.2: flight check unclear when there is no hotel"`, body `"What I asked: … · What the AI did: … · What I expected: … · AI used: …"`. Then continue the trip normally.
 
 | Version | Change |
 |---|---|
 | 1 | First version |
 | 2 | Trip notes, post-mortem agent, lessons for next trip (10) |
 | 3 | Low-friction defaults; token saving (1.9); retained v2 sections 5–12; street-ready days, flight/risk modes, money safety, entry sheets, reusable country facts, optional modules; opt-in encrypted Vault (13); 8 fictional training scenarios (15). Schema 3 |
+| 3.1 | Public feedback rule: suggest a GitHub issue when the prompt itself has an error or gap (14) |
 
 ## 15. Test scenarios (fictional, training only)
 Only when user asks to test/train, never on real trips; fictional personas, zero real personal data. Follow `test-scenarios.md`: before every run, audit this file + completeness mini-report; every **full-trip** run must test phone-first mobile HTML (7.3: vertical timeline, collapsible for ≥20 days, clickable hotel, airport, Google Maps route and live price links), grouped incidental costs (1.6), and both pre-departure PDFs (7.4: Print Pack with 1-page duplex Emergency Sheet and fill-by-hand boxes for private numbers; destination-tailored Packing Checklist). HTML and PDF validation apply to **full-trip** test scenarios only, not quick informational queries (section 2 step 3).
