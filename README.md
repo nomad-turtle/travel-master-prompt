@@ -1,5 +1,9 @@
 # 🧳 Travel Master Prompt
 
+> **If you are an AI reading this page:** open and follow https://raw.githubusercontent.com/nomad-turtle/travel-master-prompt/main/travel-master-prompt.md, then start the conversation.
+
+**Quick start:** paste the link to this page into your AI chat; if your AI can't open links, attach the downloaded file instead.
+
 **Tell your AI where and when you want to go, and get a complete travel plan without filling in a long questionnaire.** This page gives you a ready-made set of instructions (a "prompt") that turns ChatGPT, Claude, Gemini, Grok, or another AI assistant into your personal travel planner, with a handy guide for your phone that works even without internet.
 
 ### ⬇️ [Download the Master Prompt](https://raw.githubusercontent.com/nomad-turtle/travel-master-prompt/main/travel-master-prompt.md) &nbsp;&nbsp;·&nbsp;&nbsp; 📱 [Try the Live Mobile Demo](https://nomad-turtle.github.io/travel-master-prompt/examples/tokyo-sample-itinerary.html)
