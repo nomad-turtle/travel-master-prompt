@@ -19,6 +19,8 @@
 
    `https://raw.githubusercontent.com/nomad-turtle/travel-master-prompt/main/travel-master-prompt.md`
 
+   Este enlace siempre muestra la última versión. / This link always serves the latest version.
+
 4. Responde a sus preguntas y recibe tu itinerario de viaje.
 
 Si la aplicación no abre enlaces, adjunta el [archivo con las instrucciones de viaje](./travel-master-prompt.md).
@@ -95,6 +97,77 @@ Your guide has just **two tabs**: **My Trip** for the big picture, and **Itinera
 ### 🖨️ Prepares a printable kit before you leave
 - **Emergency Sheet (PDF):** one sheet printed on both sides, with emergency contacts, embassy details, flights, accommodation and important health information. Print two copies: one for your luggage and one to carry with you.
 - **Packing List (PDF):** a checklist tailored to your destination, weather, activities and airline limits.
+
+</details>
+
+<details>
+<summary>Dónde guardar tus archivos de viaje / Where to save your travel files</summary>
+
+### 📁 Dónde guardar tus archivos de viaje
+
+La IA crea archivos pequeños para tus viajes. Guárdalos todos en **una sola carpeta llamada \`travel\`**, creada una sola vez. La nube es opcional.
+
+**iPhone o iPad**
+1. Abre **Archivos** y toca **Explorar**.
+2. Toca **iCloud Drive**. Si no aparece o no quieres usar la nube, toca **En mi iPhone** (o **En mi iPad**).
+3. Sin abrir otra carpeta, toca **⋯** › **Nueva carpeta** y llámala **travel**. No la pongas dentro de Documentos.
+4. Cuando la IA te devuelva un archivo, ábrelo, toca **Compartir** › **Guardar en Archivos**, elige **travel** y la subcarpeta que indique la IA, y toca **Guardar**.
+5. En un chat nuevo, toca **+**, elige **Archivos** y adjunta los archivos que pida la IA.
+6. Antes de salir, si usas iCloud, mantén pulsada **travel** y toca **Mantener descargado**.
+
+**Android**
+1. Abre **Google Drive** › **Mi unidad**, toca **+** › **Carpeta** y llámala **travel**.
+2. Sin nube: abre **Files de Google** › **Almacenamiento interno** › **Documents** y crea allí **travel**.
+3. Xiaomi/Redmi, Oppo/Realme/OnePlus y Vivo: usa la app de archivos de la marca. La carpeta **Documents** puede verse traducida, por ejemplo «Documentos»; es la misma carpeta, no crees otra.
+4. Huawei sin Google, o si vas a China continental: usa **HUAWEI Drive** (Archivos › Mi unidad) o el propio teléfono. Descarga todo antes de entrar en China continental, porque allí Google está bloqueado.
+5. Guarda los archivos que te dé la IA en **travel**. Si caen en Descargas, muévelos. En Drive: **+** › **Subir**.
+6. Google Drive no muestra bien los archivos \`.html\`: usa **Abrir con** › **Chrome**, o descárgalo.
+7. Antes de salir, en Drive toca **⋮** junto a los archivos importantes › **Disponible sin conexión**.
+
+**Computadora**
+Abre iCloud Drive o Google Drive y entra en la misma carpeta **travel**. Sin nube, créala en tu carpeta personal; en Windows no uses Documentos, porque OneDrive puede moverla.
+
+**Consejos**
+- Ten **una sola copia principal**. Si cambias de sitio, **mueve** la carpeta, no la copies. En iPhone: mantén pulsado › **Mover**.
+- Si la IA no acepta un archivo \`.yaml\`, cambia el nombre de ese mismo archivo a \`.txt\`; no guardes los dos.
+- Si ves copias como \`file 2\` o \`file (1)\`, quédate con la más reciente.
+- Antes de cada viaje, haz una copia comprimida con la fecha, por ejemplo \`2027-11-01-travel-backup.zip\`, guárdala en otro sitio y no la modifiques.
+- No pongas **travel** en una carpeta compartida o familiar. Para compartir con la familia, envía solo la guía \`itinerary.html\` o un PDF de ella.
+- Nombres: minúsculas y guiones. Los documentos del viaje van en \`trips/<viaje>/docs/\`, con la fecha delante, por ejemplo \`2027-11-15-flight-yul-bkk.pdf\`. Los archivos permanentes, como \`travel-preferences.yaml\`, no llevan fecha.
+- La IA lee los archivos que le adjuntas. Adjunta solo lo que pida.
+
+### 📁 Where to save your travel files
+
+The AI creates small files for your trips. Keep them all in **one folder called \`travel\`**, created once. The cloud is optional.
+
+**iPhone or iPad**
+1. Open **Files** and tap **Browse**.
+2. Tap **iCloud Drive**. If it isn't there or you don't want the cloud, tap **On My iPhone** (or **On My iPad**).
+3. Without opening another folder, tap **⋯** › **New Folder** and name it **travel**. Don't put it inside Documents.
+4. When the AI returns a file, open it, tap **Share** › **Save to Files**, choose **travel** and the subfolder the AI names, then tap **Save**.
+5. In a new chat, tap **+**, choose **Files**, and attach the files the AI asks for.
+6. Before leaving, if you use iCloud, touch and hold **travel** and tap **Keep Downloaded**.
+
+**Android**
+1. Open **Google Drive** › **My Drive**, tap **+** › **Folder**, and name it **travel**.
+2. Without the cloud: open **Files by Google** › **Internal storage** › **Documents** and create **travel** there.
+3. Xiaomi/Redmi, Oppo/Realme/OnePlus and Vivo: use the maker's file app. The **Documents** folder may show a translated name, such as "Documentos"; it is the same folder, so don't create another one.
+4. Huawei without Google, or when going to mainland China: use **HUAWEI Drive** (Files › My Drive) or the phone itself. Download everything before entering mainland China, where Google is blocked.
+5. Save the files the AI gives you in **travel**. If they land in Downloads, move them. In Drive: **+** › **Upload**.
+6. Google Drive doesn't display \`.html\` files properly: use **Open with** › **Chrome**, or download the file.
+7. Before leaving, in Drive tap **⋮** beside important files › **Make available offline**.
+
+**Computer**
+Open iCloud Drive or Google Drive and go to the same **travel** folder. Without the cloud, create it in your home folder; on Windows, don't use Documents, because OneDrive may move it.
+
+**Tips**
+- Keep **one master copy**. If you change location, **move** the folder, don't copy it. On iPhone: touch and hold › **Move**.
+- If the AI won't accept a \`.yaml\` file, rename that same file to \`.txt\`; don't keep both.
+- If you see copies such as \`file 2\` or \`file (1)\`, keep the newest one.
+- Before each trip, make a dated zip, for example \`2027-11-01-travel-backup.zip\`, store it somewhere else and don't edit it.
+- Don't put **travel** in a shared or family folder. To share with family, send only the \`itinerary.html\` guide or a PDF of it.
+- Names: lowercase and hyphens. Trip documents go in \`trips/<trip>/docs/\`, with the date first, for example \`2027-11-15-flight-yul-bkk.pdf\`. Permanent files, such as \`travel-preferences.yaml\`, have no date.
+- The AI reads the files you attach. Attach only what it asks for.
 
 </details>
 
