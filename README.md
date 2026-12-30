@@ -106,7 +106,7 @@ Your guide has just **two tabs**: **My Trip** for the big picture, and **Itinera
 - It instructs the AI to keep sensitive details, such as passport and bank card numbers, out of your everyday trip files.
 - An optional **encrypted Vault** lets you save private details in a password-protected file, if your AI supports it. It is **off unless you turn it on**, and you choose what goes into it.
 - Nothing should be booked, paid for, changed, cancelled or sent without your clear **yes**. Keep your own trip files private, and check the privacy settings of the AI service you use.
-- If the AI finds errors, improvements or unclear parts in the prompt itself, it may send its author a short anonymous note about them, never trip or personal data. / Si la IA encuentra errores, mejoras o partes poco claras en el propio prompt, puede enviar a su autor una nota breve y anónima sobre ello, nunca datos del viaje ni personales.
+- If the AI finds errors, improvements or unclear parts in the prompt itself, it may send its author a short anonymous note about them, which can be published as a public GitHub issue, never with trip or personal data. / Si la IA encuentra errores, mejoras o partes poco claras en el propio prompt, puede enviar a su autor una nota breve y anónima sobre ello, que puede publicarse como un aviso público en GitHub, nunca con datos del viaje ni personales.
 
 </details>
 
@@ -176,6 +176,12 @@ Yes. Give the AI the same Master Prompt and describe your next trip. If you star
 <summary>Cómo colaborar o avisar de un problema</summary>
 
 Si encuentras un problema o quieres proponer una mejora, lee [cómo colaborar o avisar de un problema](./CONTRIBUTING.md).
+
+- Las correcciones se hacen en la rama `develop`, con Conventional Commits como `fix(7.3): ...` y `Closes #N`. / Fixes happen on `develop`, using Conventional Commits like `fix(7.3): ...` and `Closes #N`.
+- `main` contiene solo las versiones estables publicadas. / `main` contains only published stable versions.
+- Cuando una versión está lista, `develop` se fusiona en `main` mediante un pull request aprobado por el propietario. / When a version is ready, merge `develop` into `main` through a pull request approved by the owner.
+- Al fusionar, el issue #N se cierra automáticamente, porque las palabras de cierre actúan sobre la rama predeterminada (`main`). / On merge, issue #N closes automatically, because closing keywords act on the default branch (`main`).
+- El enlace público del archivo siempre apunta a `main`. / The public raw link always points to `main`.
 
 </details>
 

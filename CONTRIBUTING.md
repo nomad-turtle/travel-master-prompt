@@ -16,9 +16,16 @@ Only your GitHub username is shown. Never include personal data. / Solo se ve tu
 - Open an issue with **Suggest an improvement**, or chat about it in [Discussions](../../discussions).
 
 ## Want to change the prompt yourself? / ¿Quieres cambiar el prompt tú mismo?
+
+- Las correcciones se hacen en la rama `develop`, con Conventional Commits como `fix(7.3): ...` y `Closes #N`. / Fixes happen on `develop`, using Conventional Commits like `fix(7.3): ...` and `Closes #N`.
+- `main` contiene solo las versiones estables publicadas. / `main` contains only published stable versions.
+- Cuando una versión está lista, `develop` se fusiona en `main` mediante un pull request aprobado por el propietario. / When a version is ready, merge `develop` into `main` through a pull request approved by the owner.
+- Al fusionar, el issue #N se cierra automáticamente, porque las palabras de cierre actúan sobre la rama predeterminada (`main`). / On merge, issue #N closes automatically, because closing keywords act on the default branch (`main`).
+- El enlace público del archivo siempre apunta a `main`. / The public raw link always points to `main`.
+
 1. Click the pencil icon on `travel-master-prompt.md` (GitHub makes a copy for you).
 2. Make a small, focused change and explain why in one or two sentences.
-3. Click **Propose changes**, then **Create pull request**. The owner reviews every change before it goes live.
+3. Click **Propose changes**, then **Create pull request** targeting `develop`. The owner reviews every change before it goes live.
 
 ## Simple rules / Reglas simples
 - Keep it universal: no personal data, no links to one specific app or company.
