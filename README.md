@@ -163,3 +163,23 @@ Yes. Give the AI the same Master Prompt and describe your next trip. If you star
 > Sigue estas instrucciones. Planifica un viaje de 4 días a Kioto en abril de 2027. No tengo alergias alimentarias.
 
 No necesitas programar ni instalar nada nuevo. Recibirás una guía para tu móvil, disponible sin conexión una vez guardada, con tu itinerario, consejos de dinero y seguridad, y documentos para imprimir antes de salir. ¡Buen viaje! ✈️
+
+---
+
+#### Consumo de tokens / Token usage
+
+| Medida (tokens, o200k) | 3 meses Sudeste Asiático | Pareja 60+ Vietnam, 2 semanas |
+|---|---|---|
+| Leer el prompt | 17.264 | 17.264 |
+| Cada turno (mensaje del usuario + respuesta) | 33 · 386 · 123 | 263 · 110 |
+| Contexto reenviado en cada turno (prompt + historial) | 17.278 · 17.333 · 17.692 | 17.310 · 17.537 |
+| Guía HTML final (archivo) | 45.987 | 36.347 |
+| Todos los archivos del viaje | 58.952 | 40.855 |
+| Total procesado hasta la entrega (estimado) | ≈ 111.700 | ≈ 76.000 |
+| ChatGPT Free: contexto | no publicado; ≈ 27.000 según fuente no oficial | igual |
+| Claude Free: contexto | hasta 1M según modelo; uso limitado | igual |
+| Gemini Free: contexto | 32.000 | igual |
+| Grok Free: contexto | no publicado | igual |
+
+Medido el 30 dic 2026 con tiktoken sobre dos simulaciones ficticias; los totales incluyen los archivos generados y son estimados porque dependen de cada IA. La conversación cabe en los planes gratuitos, pero la guía HTML completa (36.000–46.000 tokens) puede no caber en una sola respuesta de un plan gratuito; conviene pedirla por partes.
+Fuentes: [ChatGPT Free](https://help.openai.com/en/articles/9275245-chatgpt-free-tier-faq) · [Claude planes](https://claude.com/pricing) · [Gemini límites](https://support.google.com/gemini/answer/16275805?hl=en) · [Grok](https://x.ai/grok)
