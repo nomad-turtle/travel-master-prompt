@@ -11,13 +11,14 @@ Automated checks update only the block below. Dates use ISO 8601 (YYYY-MM-DD).
 ```yaml
 # Source: simulaciones. Cycle 1: 33 findings (24 auto-applied, 1 owner-ordered A9, 8 held, 0 rejected).
 # Cycle 2 real runs: 27 findings (9 applied, 8 already in v3.6 duplicates, 10 held, 0 rejected).
-# Processed by formula = auto_fixes_applied + rejected + on_hold = 33 + 0 + 18 = 51; rejected+on_hold = 18/51 = 35.3%.
+# Owner review 2026-12-30 of the 18 held items: 14 applied by human review in v3.7, 4 rejected by human review (M11, M12, V7, VN-F06). Held now 0.
+# Processed by formula = auto_fixes_applied + rejected + on_hold = 33 + 4 + 0 = 37; rejected+on_hold = 4/37 = 10.8%.
 # scenarios_tested lists S1-S8 only; S9-S11 and the three real v3.5 runs also ran on 2026-12-30.
 reports_received: 60
 auto_fixes_applied: 33
 fixes_reverted: 0
-reports_rejected: 0
-reports_on_hold: 18
+reports_rejected: 4
+reports_on_hold: 0
 clean_health_days_streak: 1
 last_health_check_date: 2026-12-30
 scenarios_tested: [S1, S2, S3, S4, S5, S6, S7, S8]
