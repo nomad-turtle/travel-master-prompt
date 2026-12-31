@@ -108,7 +108,7 @@ Your guide has just **two tabs**: **My Trip** for the big picture, and **Itinera
 La IA guarda tus viajes en **Google Drive**, dentro de **una sola carpeta llamada `travel`** en Mi unidad. Si conectas Google Drive, la IA crea y actualiza las carpetas y los archivos sola. Nunca te pedirá tu contraseña: la conexión se hace en los ajustes de conectores de tu app de IA, iniciando sesión en la página de Google.
 
 - Dentro de `travel` están `travel-preferences.yaml`, `trips-index.yaml` y una carpeta por viaje, llamada `travel-<lugar>-<año>-<mes>`, por ejemplo `travel-argentina-2027-09`. Un viaje por varios países usa la región en inglés, por ejemplo `travel-europe-2027-07`.
-- Cada carpeta de viaje tiene `itinerary.html` y `print/itinerary_vNNN.pdf`. Drive no muestra el HTML como página: descárgalo o usa **Abrir en** › navegador. El PDF se abre sin conexión en la app de Drive.
+- Cada carpeta de viaje tiene `itinerary.html` y `itinerary_vNNN.pdf`. Drive no muestra el HTML como página: descárgalo o usa **Abrir en** › navegador. El PDF se abre sin conexión en la app de Drive.
 - Antes de salir, marca sin conexión, uno a uno, el PDF del itinerario, la hoja de emergencia y los documentos de `docs/`.
 - Si no conectas Google Drive, todo queda en el chat: sigue en el mismo chat o descarga los archivos y adjúntalos en un chat nuevo.
 - No pongas `travel` en una carpeta compartida. Para compartir con la familia, envía solo `itinerary.html` o su PDF.
@@ -118,7 +118,7 @@ La IA guarda tus viajes en **Google Drive**, dentro de **una sola carpeta llamad
 The AI keeps your trips in **Google Drive**, in **one folder called `travel`** in My Drive. If you connect Google Drive, the AI creates and updates the folders and files itself. It will never ask for your password: you connect it in your AI app's connector settings and sign in on Google's own page.
 
 - Inside `travel` are `travel-preferences.yaml`, `trips-index.yaml` and one folder per trip, named `travel-<place>-<YYYY>-<MM>`, for example `travel-argentina-2027-09`. A trip across several countries uses the region in English, for example `travel-europe-2027-07`.
-- Each trip folder holds `itinerary.html` and `print/itinerary_vNNN.pdf`. Drive does not show the HTML as a page: download it or use **Open in** › browser. The PDF opens offline in the Drive app.
+- Each trip folder holds `itinerary.html` and `itinerary_vNNN.pdf`. Drive does not show the HTML as a page: download it or use **Open in** › browser. The PDF opens offline in the Drive app.
 - Before leaving, mark the itinerary PDF, the emergency sheet and the files in `docs/` available offline, one by one.
 - If you do not connect Google Drive, everything stays in the chat: keep using the same chat, or download the files and attach them in a new chat.
 - Do not put `travel` in a shared folder. To share with family, send only `itinerary.html` or its PDF.
