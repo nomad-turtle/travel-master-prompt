@@ -73,7 +73,7 @@ Your guide has just **two tabs**: **My Trip** for the big picture, and **Itinera
 - Uses clear icons, labels and contrast that work well for colorblind travellers.
 - Adds **Google Maps pins** for your hotels, meals, activities and stations.
 - Lists the **first and last Metro stops** of each ride so you can check you're going the right way and know when to get off.
-- Provides full-screen **"Show driver" cards** with the address in the local language, plus allergy cards and useful local phrases.
+- Provides full-screen **"Show driver" cards** with the address in your language and in the local language, plus allergy cards and useful local phrases.
 
 ### 🛡️ Checks safety and entry requirements
 - Checks passport validity, visas and transit requirements with extra time to spare, including when you're only changing planes in a country.
@@ -107,7 +107,7 @@ Your guide has just **two tabs**: **My Trip** for the big picture, and **Itinera
 
 La IA guarda tus viajes en **Google Drive**, dentro de **una sola carpeta llamada `travel`** en Mi unidad. Si conectas Google Drive, la IA crea y actualiza las carpetas y los archivos sola. Nunca te pedirá tu contraseña: la conexión se hace en los ajustes de conectores de tu app de IA, iniciando sesión en la página de Google.
 
-- Dentro de `travel` están `travel-preferences.yaml`, `trips-index.yaml` y una carpeta por viaje, llamada `travel-<lugar>-<año>-<mes>`, por ejemplo `travel-argentina-2027-09`.
+- Dentro de `travel` están `travel-preferences.yaml`, `trips-index.yaml` y una carpeta por viaje, llamada `travel-<lugar>-<año>-<mes>`, por ejemplo `travel-argentina-2027-09`. Un viaje por varios países usa la región en inglés, por ejemplo `travel-europe-2027-07`.
 - Cada carpeta de viaje tiene `itinerary.html` y `print/itinerary_vNNN.pdf`. Drive no muestra el HTML como página: descárgalo o usa **Abrir en** › navegador. El PDF se abre sin conexión en la app de Drive.
 - Antes de salir, marca sin conexión, uno a uno, el PDF del itinerario, la hoja de emergencia y los documentos de `docs/`.
 - Si no conectas Google Drive, todo queda en el chat: sigue en el mismo chat o descarga los archivos y adjúntalos en un chat nuevo.
@@ -117,7 +117,7 @@ La IA guarda tus viajes en **Google Drive**, dentro de **una sola carpeta llamad
 
 The AI keeps your trips in **Google Drive**, in **one folder called `travel`** in My Drive. If you connect Google Drive, the AI creates and updates the folders and files itself. It will never ask for your password: you connect it in your AI app's connector settings and sign in on Google's own page.
 
-- Inside `travel` are `travel-preferences.yaml`, `trips-index.yaml` and one folder per trip, named `travel-<place>-<YYYY>-<MM>`, for example `travel-argentina-2027-09`.
+- Inside `travel` are `travel-preferences.yaml`, `trips-index.yaml` and one folder per trip, named `travel-<place>-<YYYY>-<MM>`, for example `travel-argentina-2027-09`. A trip across several countries uses the region in English, for example `travel-europe-2027-07`.
 - Each trip folder holds `itinerary.html` and `print/itinerary_vNNN.pdf`. Drive does not show the HTML as a page: download it or use **Open in** › browser. The PDF opens offline in the Drive app.
 - Before leaving, mark the itinerary PDF, the emergency sheet and the files in `docs/` available offline, one by one.
 - If you do not connect Google Drive, everything stays in the chat: keep using the same chat, or download the files and attach them in a new chat.
